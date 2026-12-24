@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.vrm binary
+*.glb binary
+*.vrma binary
+*.png binary
+*.webp binary

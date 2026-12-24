@@ -1,0 +1,49 @@
+# ==========================================
+# Shiori Desktop Pet (3D Edition) .gitignore
+# ==========================================
+
+# Local runtime state, secrets (LanToken), personal diary & WebView2 cache
+data/
+review/
+
+# Compiled binaries, release bundles & checksums (attach to GitHub Releases)
+bin/
+*.exe
+*.exe~
+*.dll
+*.pdb
+*.zip
+SHA256SUMS.txt
+
+# Node / Python build caches & dependencies
+node_modules/
+src/web/dist/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Exclude 2D Live2D / Chibi assets, 2D rigging workspaces & internal process logs (3D-only public repo)
+assets/models/
+assets/chibi/
+assets/source/
+assets/multiview/
+assets/lips/
+assets/20261224181319_9b7b51b4.glb
+01-使用与完善说明.md
+02-验收与测试记录.md
+src/pipeline/*
+!src/pipeline/refine_hunyuan_3d.py
+!src/pipeline/customize_vrm_shiori.py
+
+# Exclude personal / third-party VRM skins & VRoid custom items (avoid redistribution issues)
+assets/vrm/_originals/
+assets/vrm/コンプリート版/
+assets/vrm/黒のメイド服_無料版_/
+assets/vrm/*.vrm
+assets/vrm/*.glb
+!assets/vrm/sample_seed_san.vrm
+!assets/vrm/shiori-3d-sample.glb
+
+# Exclude pixiv VRoid official animation pack (users can download free pack directly)
+assets/vrm/animations/vrma_0*.vrma

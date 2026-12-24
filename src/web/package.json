@@ -1,0 +1,26 @@
+{
+  "name": "shiori-desktop-pet-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5173",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173"
+  },
+  "dependencies": {
+    "@ikijs/engine": "^0.16.0",
+    "@ikijs/format": "^0.15.0",
+    "@pixiv/three-vrm": "^3.7.0",
+    "@pixiv/three-vrm-animation": "^3.7.0",
+    "@types/qrcode": "^1.5.6",
+    "@types/three": "^0.188.0",
+    "qrcode": "^1.5.4",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0"
+  }
+}
