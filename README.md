@@ -1,5 +1,9 @@
 # Shiori 3D Desktop Pet 🎄
 
+<p align="center">
+  <strong>简体中文</strong> | <a href="README.en.md">English</a>
+</p>
+
 > *“比起一个正儿八经、追求实用的开源项目，我更希望它是一份有点笨拙、但很认真准备过的圣诞礼物。”*
 
 平安夜快乐。
