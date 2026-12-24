@@ -1,6 +1,17 @@
-# Shiori 3D Desktop Pet
+# Shiori 3D Desktop Pet 🎄
 
-基于 **Go + Win32 + WebView2 + Three.js (`@pixiv/three-vrm`)** 打造的轻量级 Windows 原生透明 3D 桌面伴侣，内置 **120 FPS** 高刷骨骼动捕渲染、**Antigravity 原生任务联动**、**手机局域网进度看板** 与 **纯本地场景守护**。
+> *“比起一个正儿八经、追求实用的开源项目，我更希望它是一份有点笨拙、但很认真准备过的圣诞礼物。”*
+
+平安夜快乐。
+
+这个小项目最初只是趁着周额度重置前的一次心血来潮，结果一路越改越上头：
+- 明明 Antigravity 自己就有手机端，还是没忍住手痒造了个手机局域网进度看板的轮子；
+- 为了不让她在抬头看光标时翻白眼、不让鼓掌像两块木板互拍、不让头在动捕结束时突然原地起飞，前前后后修了一整个平安夜；
+- 连她打完盹之后记得睁开眼睛这件事，都是在打包发版前最后五分钟才抓出来修好的。
+
+它或许不算多“实用”，甚至带着一点自娱自乐的笨拙。但如果偶尔加班、赶工或者发呆时，屏幕右下角有这么一个小家伙在 120 帧里安安静静陪着你、替你鼓掌、提醒你伸个懒腰，那这个轮子就造得很值了。
+
+基于 **Go + Win32 + WebView2 + Three.js (`@pixiv/three-vrm`)** 打造的轻量级 Windows 原生透明 3D 桌面伴侣，内置 **120 FPS** 骨骼动捕、**Antigravity 原生任务联动**、**手机局域网进度看板** 与 **纯本地场景守护**。
 
 <p align="center">
   <img src="docs/screenshots/preview-clap.png" alt="鼓掌动作实拍" width="240" />
@@ -87,3 +98,7 @@ Shiori-Desktop-Pet/
 - 代码本体采用 **MIT License**，详见 [LICENSE](LICENSE)。
 - 渲染与动捕基于 [Three.js](https://threejs.org/)、[@pixiv/three-vrm](https://github.com/pixiv/three-vrm) 与 [@pixiv/three-vrm-animation](https://github.com/pixiv/three-vrm-animation)。
 - 示范模型 `sample_seed_san.vrm` 遵循 [VRM Public License 1.0](https://vrm.dev/licenses/1.0/)；预制 `idle_loop.vrma` 与 `daily_*.vrma` 源自开源社区（AIRI / ChatVRM / tk256ailab/vrm-viewer）。
+
+---
+
+*Merry Christmas. 愿屏幕亮着的时候，角落里总有一点温柔的光陪着你。*
